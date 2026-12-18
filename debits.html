@@ -890,5 +890,7 @@ drop.addEventListener('dragleave', () => drop.classList.remove('over'));
 drop.addEventListener('drop', e => { e.preventDefault(); drop.classList.remove('over'); if (e.dataTransfer.files.length) load(e.dataTransfer.files); });
 if (!('DecompressionStream' in window)) showErr('Ce navigateur est trop ancien (il lui manque la décompression intégrée). Utilise Edge ou Chrome récents.');
 </script>
+<!-- pastille « ← Hub » quand ouvert depuis le hub -->
+<script src="https://fabienpublimax82-sketch.github.io/pmx-hub/retour.js" defer></script>
 </body>
 </html>

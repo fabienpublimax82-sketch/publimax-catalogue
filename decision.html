@@ -20,4 +20,6 @@ fetch('config.json',{cache:'no-store'}).then(function(r){return r.json()}).then(
 function go(y,ed){$('ok').disabled=$('no').disabled=$('ed').disabled=true;$('msg').style.color='';$('msg').textContent='…';post({a:'dec',id:q.id,n:q.n,yes:y,ed:!!ed}).then(function(r){if(!r.ok)throw new Error(r.err||'Erreur');show(r.r);$('msg').textContent=r.r.st==='ok'?(r.r.ed?'Accès autorisé, avec le droit de modifier le catalogue.':'Accès autorisé (sans modification du catalogue).'):'Accès refusé.'})
 .catch(function(e){$('ok').disabled=$('no').disabled=$('ed').disabled=false;fail(e.message||'Pas de réseau.')})}
 $('ok').onclick=function(){go(true)};$('ed').onclick=function(){go(true,true)};$('no').onclick=function(){go(false)}})();
-</script></body></html>
+</script><!-- pastille « ← Hub » quand ouvert depuis le hub -->
+<script src="https://fabienpublimax82-sketch.github.io/pmx-hub/retour.js" defer></script>
+</body></html>
